@@ -1,7 +1,7 @@
 import dotenv from "dotenv"
 import express from "express"
 import cors from "cors"
-import { connectDB } from "./server/src/config/db.js"
+import { connectDB } from "./src/config/db.js"
 
 dotenv.config()
 
