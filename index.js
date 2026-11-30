@@ -8,7 +8,11 @@ dotenv.config()
 const app = express()
 connectDB()
 
+app.get('/health',(req,res) =>{
 
+res.send("the server is healthy")
+
+})
 
 const port = process.env.PORT
 
